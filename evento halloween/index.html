@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Halloween</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="est.css" rel="stylesheet">
+</head>
+<body>
+     <header>
+    <h1>🎃 Fiesta de Halloween 🕸️</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="pag1x.html">El Evento</a>
+      <a href="pag2.html">Galería</a>
+    </nav>
+  </header>
+    <div class="container">
+        <!-- Murciélagos decorativos -->
+        <div class="bat" style="top: 10%; left: 5%; animation-delay: 0s;">🦇</div>
+        <div class="bat" style="top: 20%; left: 15%; animation-delay: 2s;">🦇</div>
+        <div class="bat" style="top: 15%; left: 25%; animation-delay: 4s;">🦇</div>
+        <div class="bat" style="top: 25%; left: 35%; animation-delay: 6s;">🦇</div>
+        <div class="bat" style="top: 10%; left: 45%; animation-delay: 8s;">🦇</div>
+        <div class="bat" style="top: 20%; left: 55%; animation-delay: 10s;">🦇</div>
+        <div class="bat" style="top: 15%; left: 65%; animation-delay: 12s;">🦇</div>
+        <div class="bat" style="top: 25%; left: 75%; animation-delay: 14s;">🦇</div>
+        
+        <header>
+            <h1>Dark romantic dreams</h1>
+            <div class="subtitle">¡Una noche de terror y diversión!</div>
+            <div class="pumpkin">🎃</div>
+        </header>
+        
+        <div class="invitation-card">
+            <div class="details">
+                <p><strong>Fecha:</strong> 31 de Octubre, 2025</p>
+                <p><strong>Hora:</strong> 19:00 - Hasta el amanecer</p>
+                <p><strong>Lugar:</strong> Mansión del Terror, Calle de los Papus #13</p>
+                <p><strong>Dress Code:</strong> Tu mejor disfraz de terror, menos las weas simples xdxd</p>
+                <p>¡Prepárate para una noche llena de sorpresas escalofriantes, música espeluznante, 
+                concursos de disfraces con premios terroríficos, y mucho más! No olvides traer tu 
+                mejor actitud y tu apetito por la diversión... y por los dulces. Ademas de la sorpresa especial, Las Góticas con falta de atencion paternal/p>
+            </div>
+            
+            <div class="rsvp-form">
+                <h2>Confirma tu asistencia</h2>
+                <form id="rsvpForm">
+                    <div class="form-group">
+                        <label for="name">Nombre completo:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guests">Número de acompañantes:</label>
+                        <select id="guests" name="guests">
+                            <option value="0">0</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5 o más</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="costume">Describe tu disfraz:</label>
+                        <textarea id="costume" name="costume" placeholder="Cuéntanos sobre tu disfraz..."></textarea>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="contest" name="contest">
+                        <label for="contest">Participaré en el concurso de disfraces</label>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="allergies" name="allergies">
+                        <label for="allergies">Mi mamá no me deja, soy medio especial GAAA</label>
+                    </div>
+                    
+                    <button type="submit">¡Confirmar Asistencia!</button>
+                </form>
+                
+                <div class="confirmation" id="confirmationMessage">
+                    <h2>¡Gracias por confirmar!</h2>
+                    <p>Tu respuesta ha sido registrada. Te esperamos en nuestra espeluznante fiesta.</p>
+                    <p>Recibirás un correo de confirmación con todos los detalles.</p>
+                    <div class="pumpkin">🎃</div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 Dark Romantic Dreams | Organizado por Khaeltasnttt </p>
+            <p>Para consultas: IG: khaeltasnttt  | Tel: 76729698</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
